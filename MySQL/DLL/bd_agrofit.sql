@@ -338,7 +338,7 @@ CREATE TABLE IF NOT EXISTS `atencion_mensajes_contacto` (
 	`id_atencion_mensajes_contacto_pk` INT(11) NOT NULL AUTO_INCREMENT,
 	`id_mensaje_fk` INT(11) NOT NULL,
 	`id_administrador_fk` INT(11) NOT NULL,
-	`observacion` TEXT DEFAULT NULL,
+	`observacion` TEXT NOT NULL,
 	`id_estado_fk` INT(11) NOT NULL,
 	`fecha` DATETIME NOT NULL,
 	PRIMARY KEY (`id_atencion_mensajes_contacto_pk`),
