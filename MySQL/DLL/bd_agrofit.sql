@@ -4217,16 +4217,6 @@ INSERT IGNORE INTO `ejercicios_musculo` (
 		`id_musculo_fk`,
 		`id_tipo_participacion_musculo_fk`
 	)
-INSERT IGNORE INTO `rutinas` (
-    `id_rutina_pk`,
-    `nombre_rutina`,
-    `id_objetivo_rutina_fk`,
-    `id_nivel_rutina_fk`,
-    `id_estado_rutina_fk`
-) VALUES
-    (1, 'Full Body Adaptación', 3, 1, 1),
-    (2, 'Hipertrofia Tren Superior', 1, 2, 1),
-    (3, 'Fuerza Tren Inferior', 2, 3, 1);
 VALUES (1, 1, 1, 1),
 	(2, 1, 5, 2),
 	(3, 1, 3, 2),
@@ -4261,6 +4251,16 @@ VALUES (1, 1, 1, 1),
 	(32, 19, 7, 1),
 	(33, 19, 9, 2),
 	(34, 20, 2, 1);
+INSERT IGNORE INTO `rutinas` (
+    `id_rutina_pk`,
+    `nombre_rutina`,
+    `id_objetivo_rutina_fk`,
+    `id_nivel_rutina_fk`,
+    `id_estado_rutina_fk`
+) VALUES
+    (1, 'Full Body Adaptación', 3, 1, 1),
+    (2, 'Hipertrofia Tren Superior', 1, 2, 1),
+    (3, 'Fuerza Tren Inferior', 2, 3, 1);
 INSERT IGNORE INTO `estados_asignacion` (
 		`id_estado_asignacion_pk`,
 		`nombre_estado_asignacion`
