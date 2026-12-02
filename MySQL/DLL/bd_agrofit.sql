@@ -176,7 +176,7 @@ CREATE TABLE IF NOT EXISTS `centros_formacion` (
 CREATE TABLE IF NOT EXISTS `areas` (
 	`idArea` int(11) NOT NULL AUTO_INCREMENT,
 	`nombreArea` varchar(150) NOT NULL,
-	`codCentro_FK` char(6) DEFAULT NULL,
+	`codCentro_FK` char(6) NOT NULL,
 	PRIMARY KEY (`idArea`),
 	UNIQUE KEY `uk_nombre_area` (`nombreArea`),
 	KEY `codCentro_FK` (`codCentro_FK`),
