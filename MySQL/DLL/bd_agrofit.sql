@@ -3201,6 +3201,23 @@ VALUES (1, 'Pendiente'),
 	(3, 'Respondido'),
 	(4, 'Archivado'),
 	(5, 'Spam');
+INSERT IGNORE INTO `mensajes_contacto` (
+    `id_mensaje_pk`,
+    `nombres_remitente`,
+    `correo_remitente`,
+    `titulo_mensaje`,
+    `contenido_mensaje`,
+    `fecha_envio`,
+    `id_estado_contacto_fk`
+) VALUES (
+    2,
+    'Laura Valentina Ríos',
+    'laura.rios.externa@gmail.com',
+    'Información de inscripción externa',
+    'Buenas tardes, quisiera saber qué requisitos piden para solicitar acceso al gimnasio.',
+    '2026-12-02 19:24:00',
+    1
+);
 INSERT IGNORE INTO `entrenadores` (
 		`id_entrenador_pk`,
 		`id_usuario_entrenador_fk`,
@@ -4261,6 +4278,18 @@ INSERT IGNORE INTO `rutinas` (
     (1, 'Full Body Adaptación', 3, 1, 1),
     (2, 'Hipertrofia Tren Superior', 1, 2, 1),
     (3, 'Fuerza Tren Inferior', 2, 3, 1);
+INSERT IGNORE INTO `horarios` (
+    `id_horario_pk`,
+    `id_jornada_horario_fk`,
+    `hora_inicio_horario`,
+    `hora_fin_horario`,
+    `cupo_maximo_horario`,
+    `id_entrenador_horario_fk`,
+    `estado_horario`
+) VALUES
+    (1, 1, '07:00:00', '08:30:00', 20, 1, 1),
+    (2, 2, '14:00:00', '15:30:00', 20, 1, 1),
+    (3, 3, '18:00:00', '19:30:00', 15, 1, 1);
 INSERT IGNORE INTO `estados_asignacion` (
 		`id_estado_asignacion_pk`,
 		`nombre_estado_asignacion`
